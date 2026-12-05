@@ -1,0 +1,39 @@
+# VexRailgun config. Restart the server after editing.
+
+# ---- Schematic paste ----
+# /spawnrailgun pastes plugins/VexRailgun/<schematic-file> if it exists (WorldEdit .schem format)
+schematic-file: railgun.schem
+# Also paste the air blocks (clears space for the build)
+paste-air: true
+# Fill every chest in the pasted build with armor stands
+fill-chests-with-armor-stands: true
+# Safety limit on schematic size (width x height x length)
+max-volume: 200000
+
+# ---- Built-in simple railgun (used when there is no .schem, or /spawnrailgun simple) ----
+# What fires, all in the same tick, when someone lands on the pressure plate
+arrows: 8
+arrow-speed: 4.0
+tnt: 3
+tnt-fuse-ticks: 40
+tnt-speed: 2.0
+minecarts: 2
+minecart-type: normal      # normal or tnt
+minecart-lifetime-ticks: 200
+wind-charges: 4
+wind-speed: 2.0
+
+# Slight upward angle of the shot (0 = flat)
+pitch: 0.05
+
+# How high above the pressure plate the cushion floats
+cushion-height: 4
+
+# Raise/lower the seated player if they sink into or float above the cushion
+seat-y-offset: 0.4
+
+# Delay between shots (20 ticks = 1 second)
+cooldown-ticks: 40
+
+# true = TNT and TNT minecarts from the railgun hurt players but don't break blocks
+protect-blocks: true

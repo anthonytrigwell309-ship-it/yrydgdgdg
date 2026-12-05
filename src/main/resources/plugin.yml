@@ -1,0 +1,13 @@
+name: VexRailgun
+version: ${project.version}
+main: com.vexom.railgun.VexRailgun
+api-version: '26.1'
+description: Spawnable one-tick railgun with a fall-through cushion.
+commands:
+  spawnrailgun:
+    description: Paste the railgun schematic (or a simple built-in one) at your position.
+    usage: /spawnrailgun [remove|undo|simple]
+permissions:
+  vexrailgun.use:
+    description: Spawn and remove railguns
+    default: op
